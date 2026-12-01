@@ -1798,6 +1798,7 @@ My profile on LeetCode: <https://leetcode.com/u/SuxrobGM>
 | 2373 | [Largest Local Values in a Matrix](https://leetcode.com/problems/largest-local-values-in-a-matrix) | [C#](./src/CSharp/Solutions/Solution2373.cs) | Easy |
 | 2374 | [Node With Highest Edge Score](https://leetcode.com/problems/node-with-highest-edge-score) | [C#](./src/CSharp/Solutions/Solution2374.cs) | Medium |
 | 2375 | [Construct Smallest Number From DI String](https://leetcode.com/problems/construct-smallest-number-from-di-string) | [C#](./src/CSharp/Solutions/Solution2375.cs) | Medium |
+| 2376 | [Count Special Integers](https://leetcode.com/problems/count-special-integers) | [C#](./src/CSharp/Solutions/Solution2376.cs) | Hard |
 | 2622 | [Cache With Time Limit](https://leetcode.com/problems/cache-with-time-limit)                                                                                                                 | [TypeScript](./src/TypeScript/solutions/solution2622.ts) | Medium     |
 | 2621 | [Sleep](https://leetcode.com/problems/sleep)                                                                                                                                                 | [TypeScript](./src/TypeScript/solutions/solution2621.ts) | Easy       |
 | 2623 | [Memoize](https://leetcode.com/problems/memoize)                                                                                                                                             | [TypeScript](./src/TypeScript/solutions/solution2623.ts) | Medium     |
