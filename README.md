@@ -1802,6 +1802,7 @@ My profile on LeetCode: <https://leetcode.com/u/SuxrobGM>
 | 2379 | [Minimum Recolors to Get K Consecutive Black Blocks](https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks) | [C#](./src/CSharp/Solutions/Solution2379.cs) | Easy |
 | 2380 | [Time Needed to Rearrange a Binary String](https://leetcode.com/problems/time-needed-to-rearrange-a-binary-string) | [C#](./src/CSharp/Solutions/Solution2380.cs) | Medium |
 | 2381 | [Shifting Letters II](https://leetcode.com/problems/shifting-letters-ii) | [C#](./src/CSharp/Solutions/Solution2381.cs) | Medium |
+| 2382 | [Maximum Segment Sum After Removals](https://leetcode.com/problems/maximum-segment-sum-after-removals) | [C#](./src/CSharp/Solutions/Solution2382.cs) | Hard |
 | 2622 | [Cache With Time Limit](https://leetcode.com/problems/cache-with-time-limit)                                                                                                                 | [TypeScript](./src/TypeScript/solutions/solution2622.ts) | Medium     |
 | 2621 | [Sleep](https://leetcode.com/problems/sleep)                                                                                                                                                 | [TypeScript](./src/TypeScript/solutions/solution2621.ts) | Easy       |
 | 2623 | [Memoize](https://leetcode.com/problems/memoize)                                                                                                                                             | [TypeScript](./src/TypeScript/solutions/solution2623.ts) | Medium     |
