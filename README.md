@@ -1818,6 +1818,7 @@ My profile on LeetCode: <https://leetcode.com/u/SuxrobGM>
 | 2399 | [Check Distances Between Same Letters](https://leetcode.com/problems/check-distances-between-same-letters) | [C#](./src/CSharp/Solutions/Solution2399.cs) | Easy |
 | 2400 | [Number of Ways to Reach a Position After Exactly k Steps](https://leetcode.com/problems/number-of-ways-to-reach-a-position-after-exactly-k-steps) | [C#](./src/CSharp/Solutions/Solution2400.cs) | Medium |
 | 2401 | [Longest Nice Subarray](https://leetcode.com/problems/longest-nice-subarray) | [C#](./src/CSharp/Solutions/Solution2401.cs) | Medium |
+| 2402 | [Meeting Rooms III](https://leetcode.com/problems/meeting-rooms-iii) | [C#](./src/CSharp/Solutions/Solution2402.cs) | Hard |
 | 2622 | [Cache With Time Limit](https://leetcode.com/problems/cache-with-time-limit)                                                                                                                 | [TypeScript](./src/TypeScript/solutions/solution2622.ts) | Medium     |
 | 2621 | [Sleep](https://leetcode.com/problems/sleep)                                                                                                                                                 | [TypeScript](./src/TypeScript/solutions/solution2621.ts) | Easy       |
 | 2623 | [Memoize](https://leetcode.com/problems/memoize)                                                                                                                                             | [TypeScript](./src/TypeScript/solutions/solution2623.ts) | Medium     |
