@@ -1823,6 +1823,7 @@ My profile on LeetCode: <https://leetcode.com/u/SuxrobGM>
 | 2405 | [Optimal Partition of String](https://leetcode.com/problems/optimal-partition-of-string) | [C#](./src/CSharp/Solutions/Solution2405.cs) | Medium |
 | 2406 | [Divide Intervals Into Minimum Number of Groups](https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups) | [C#](./src/CSharp/Solutions/Solution2406.cs) | Medium |
 | 2407 | [Longest Increasing Subsequence II](https://leetcode.com/problems/longest-increasing-subsequence-ii) | [C#](./src/CSharp/Solutions/Solution2407.cs) | Hard |
+| 2408 | [Design SQL](https://leetcode.com/problems/design-sql) | [C#](./src/CSharp/Solutions/Solution2408.cs) | Medium |
 | 2622 | [Cache With Time Limit](https://leetcode.com/problems/cache-with-time-limit)                                                                                                                 | [TypeScript](./src/TypeScript/solutions/solution2622.ts) | Medium     |
 | 2621 | [Sleep](https://leetcode.com/problems/sleep)                                                                                                                                                 | [TypeScript](./src/TypeScript/solutions/solution2621.ts) | Easy       |
 | 2623 | [Memoize](https://leetcode.com/problems/memoize)                                                                                                                                             | [TypeScript](./src/TypeScript/solutions/solution2623.ts) | Medium     |
