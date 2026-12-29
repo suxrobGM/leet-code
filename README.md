@@ -1826,6 +1826,7 @@ My profile on LeetCode: <https://leetcode.com/u/SuxrobGM>
 | 2408 | [Design SQL](https://leetcode.com/problems/design-sql) | [C#](./src/CSharp/Solutions/Solution2408.cs) | Medium |
 | 2409 | [Count Days Spent Together](https://leetcode.com/problems/count-days-spent-together) | [C#](./src/CSharp/Solutions/Solution2409.cs) | Easy |
 | 2410 | [Maximum Matching of Players With Trainers](https://leetcode.com/problems/maximum-matching-of-players-with-trainers) | [C#](./src/CSharp/Solutions/Solution2410.cs) | Medium |
+| 2411 | [Smallest Subarrays With Maximum Bitwise OR](https://leetcode.com/problems/smallest-subarrays-with-maximum-bitwise-or) | [C#](./src/CSharp/Solutions/Solution2411.cs) | Medium |
 | 2622 | [Cache With Time Limit](https://leetcode.com/problems/cache-with-time-limit)                                                                                                                 | [TypeScript](./src/TypeScript/solutions/solution2622.ts) | Medium     |
 | 2621 | [Sleep](https://leetcode.com/problems/sleep)                                                                                                                                                 | [TypeScript](./src/TypeScript/solutions/solution2621.ts) | Easy       |
 | 2623 | [Memoize](https://leetcode.com/problems/memoize)                                                                                                                                             | [TypeScript](./src/TypeScript/solutions/solution2623.ts) | Medium     |
